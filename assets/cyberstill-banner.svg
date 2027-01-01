@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
+<title id="title">CyberStill — César Adrián Guevara Salcedo</title>
+<desc id="desc">Backend, cloud and defensive security engineering. Dark navy and cyan graphic identity.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#091422"/><stop offset="1" stop-color="#101F33"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2DD4BF"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#233A50" stroke-width="0.7" opacity=".5"/></pattern>
+</defs>
+<rect width="1000" height="240" rx="20" fill="url(#bg)"/>
+<rect x="1" y="1" width="998" height="238" rx="19" fill="url(#grid)" stroke="#26435C"/>
+<rect x="21" y="28" width="4" height="184" rx="2" fill="url(#accent)"/>
+<g transform="translate(47 37)">
+  <rect width="160" height="166" rx="18" fill="#0C1A2B" stroke="#32566C"/>
+  <path d="M80 19 136 51v65l-56 32-56-32V51z" fill="none" stroke="url(#accent)" stroke-width="2.5"/>
+  <path d="M100 49H67L48 68v31l19 19h33" fill="none" stroke="#E1F2F9" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M111 57l-24 26 24 27" fill="none" stroke="#2DD4BF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="80" cy="19" r="4" fill="#38BDF8"/><circle cx="136" cy="116" r="4" fill="#2DD4BF"/><circle cx="24" cy="116" r="4" fill="#38BDF8"/>
+</g>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+  <text x="242" y="55" fill="#67E8F9" font-size="15" letter-spacing="3">CYBERSTILL / ENGINEERING</text>
+  <text x="242" y="103" fill="#F0F9FF" font-size="35" font-weight="700">CÉSAR ADRIÁN</text>
+  <text x="242" y="143" fill="#F0F9FF" font-size="35" font-weight="700">GUEVARA SALCEDO</text>
+  <text x="244" y="172" fill="#9FB7C9" font-size="15">Backend · Cloud · Defensive Security</text>
+  <g transform="translate(242 190)" font-size="12" font-weight="500"><rect width="128" height="25" rx="5" fill="#11343C" stroke="#226363"/><text x="64" y="17" text-anchor="middle" fill="#80F0D5">SECURE BY DESIGN</text><rect x="136" width="116" height="25" rx="5" fill="#102C42" stroke="#2C5C7C"/><text x="194" y="17" text-anchor="middle" fill="#7DD3FC">BUILD &amp; VERIFY</text><text x="268" y="17" fill="#9FB7C9">LIMA, PERU · UTC−5</text></g>
+</g>
+<g fill="none" stroke="#2A5672" stroke-width="1.5" opacity=".65"><path d="M796 25h100l52 52v55M829 43h56l45 45v44M842 200h63l42-42M904 20v13h63M970 148v61h-98"/><circle cx="948" cy="132" r="4" fill="#38BDF8"/><circle cx="842" cy="200" r="4" fill="#2DD4BF"/><circle cx="796" cy="25" r="4" fill="#38BDF8"/></g>
+</svg>
