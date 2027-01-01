@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-labelledby="title desc">
+<title id="title">César Adrián Guevara Salcedo — CyberStill</title>
+<desc id="desc">Minimal typographic banner: backend, cloud and defensive security.</desc>
+<rect x="1" y="1" width="998" height="148" rx="12" fill="#101C2B" stroke="#26384A"/>
+<rect x="28" y="25" width="3" height="100" rx="1.5" fill="#40C9B0"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="48" y="41" fill="#78D8C8" font-size="14" font-weight="600" letter-spacing="2.5">CYBERSTILL</text>
+<text x="48" y="86" fill="#F2F7FC" font-size="34" font-weight="700">César Adrián Guevara Salcedo</text>
+<text x="49" y="113" fill="#A9BACB" font-size="17">Backend  ·  Cloud  ·  Defensive Security</text>
+<text x="969" y="113" text-anchor="end" fill="#8398AB" font-size="13">Lima, Peru</text>
+</g></svg>
